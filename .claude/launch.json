@@ -1,0 +1,20 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Next.js Dev (astro-website)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000,
+      "autoPort": true,
+      "cwd": "D:\\ASTRO Website"
+    },
+    {
+      "name": "Sanity Studio (astro-site-studio)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3333,
+      "cwd": "D:\\astro-site-studio"
+    }
+  ]
+}
